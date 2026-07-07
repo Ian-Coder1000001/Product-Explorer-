@@ -75,3 +75,4 @@ src/
 - Cache the product list (e.g. with a simple in-memory or `sessionStorage` cache) so returning to the list page from details doesn't feel like it "starts over" — currently harmless since the fetch is fast, but would matter with a slower API.
 - Add a proper error boundary around routes.
 - Category filter currently resets to page 1 but doesn't clear a search term that no longer matches anything in that category — could cross-validate filters against each other more explicitly.
+# Product-Explorer-
